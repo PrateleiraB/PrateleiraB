@@ -15,7 +15,7 @@ const PRODUCTS = [
     price: "R$ 149,00",
     oldPrice: "",
     description: "Fone Bluetooth compacto com estojo de carregamento.",
-    image: "assets/soundcore-p20i.jpg",
+    image: "https://cdn.shopify.com/s/files/1/0515/5553/2976/files/5181ILcyQJL._AC_SX679_1534x.jpg?v=1749788195",
     tag: "ACHADO EM DESTAQUE",
     link: "https://meli.la/1nJmkLL",
     featured: true
