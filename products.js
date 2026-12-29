@@ -17,7 +17,7 @@ const PRODUCTS = [
     description: "Fone Bluetooth compacto com estojo de carregamento.",
     image: "assets/soundcore-p20i.jpg",
     tag: "ACHADO EM DESTAQUE",
-    link: "COLE_AQUI_SEU_LINK_DE_AFILIADO",
+    link: "https://meli.la/1nJmkLL",
     featured: true
   }
 ];
