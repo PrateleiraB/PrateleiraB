@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10243a">
+  <meta name="description" content="Prateleira B — o lado B dos bons achados. Tecnologia, casa, beleza e ofertas selecionadas.">
+  <title>Prateleira B. | O lado B dos bons achados</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Prateleira B, início">
+      <span class="brand-mark">B.</span>
+      <span class="brand-name">PRATELEIRA <b>B.</b></span>
+    </a>
+    <a class="header-link" href="#produtos">Ver achados <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><span class="eyebrow-line"></span> CURADORIA DE ACHADOS</div>
+      <h1>O lado B dos<br><em>bons achados.</em></h1>
+      <p>Produtos que chamam atenção. Ofertas que merecem ser encontradas.</p>
+      <a class="hero-cta" href="#produtos">Explore os achados <span aria-hidden="true">↓</span></a>
+      <div class="hero-index" aria-hidden="true">PB — 001 / 2026</div>
+    </section>
+
+    <section class="featured-section" id="produtos">
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow dark"><span class="eyebrow-line"></span> SELEÇÃO DA PRATELEIRA</div>
+          <h2>Achados em destaque<span>.</span></h2>
+        </div>
+        <span class="section-count" id="product-count">01 ITEM</span>
+      </div>
+
+      <div class="filters" id="filters" aria-label="Filtrar produtos"></div>
+      <div class="product-grid" id="product-grid" aria-live="polite"></div>
+      <p class="empty-state" id="empty-state" hidden>Nenhum produto nesta categoria por enquanto.</p>
+    </section>
+
+    <section class="about-strip">
+      <div class="about-symbol">B.</div>
+      <div>
+        <div class="eyebrow light">MENOS ENROLAÇÃO. MAIS DESCOBERTAS.</div>
+        <h2>O próximo bom achado<br>pode estar aqui.</h2>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="footer-brand" href="#">PRATELEIRA B.</a>
+    <span>O lado B dos bons achados.</span>
+    <span class="disclosure">Alguns links podem gerar comissão para a Prateleira B, sem custo adicional para você.</span>
+    <span class="copyright">© <span id="year"></span> Prateleira B.</span>
+  </footer>
+
+  <script src="products.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
