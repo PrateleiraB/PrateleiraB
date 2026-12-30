@@ -1,65 +1,180 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#10243a">
-  <meta name="description" content="Prateleira B — o lado B dos bons achados. Tecnologia, casa, beleza e ofertas selecionadas.">
-  <title>Prateleira B. | O lado B dos bons achados</title>
+  <meta name="theme-color" content="#f6f2ea">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="Prateleira B. — curadoria independente de ofertas de várias lojas. Produtos selecionados, links transparentes e um catálogo simples de explorar.">
+  <meta name="robots" content="index, follow">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Prateleira B.">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Prateleira B. — O lado B dos bons achados">
+  <meta property="og:description" content="Curadoria independente de ofertas de várias lojas, com links transparentes e navegação sem labirinto.">
+  <meta name="twitter:card" content="summary">
+  <link rel="canonical" href="https://prateleirab.github.io/PrateleiraB/">
+  <meta property="og:url" content="https://prateleirab.github.io/PrateleiraB/">
+  <title>Prateleira B. — Curadoria de ofertas de várias lojas</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <a class="skip-link" href="#produtos">Pular para os achados</a>
+
   <header class="site-header">
-    <a class="brand" href="#" aria-label="Prateleira B, início">
-      <span class="brand-mark">B.</span>
-      <span class="brand-name">PRATELEIRA <b>B.</b></span>
-    </a>
-    <a class="header-link" href="#produtos">Ver achados <span aria-hidden="true">↗</span></a>
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="Prateleira B., início">
+        <span class="brand-mark" aria-hidden="true">B</span>
+        <span class="brand-name">Prateleira <b>B.</b></span>
+      </a>
+      <nav class="site-nav" aria-label="Navegação principal">
+        <a href="#produtos">Achados</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a class="nav-cta" href="#produtos">Explorar <span aria-hidden="true">↓</span></a>
+      </nav>
+    </div>
   </header>
 
-  <main>
-    <section class="hero">
-      <div class="eyebrow"><span class="eyebrow-line"></span> CURADORIA DE ACHADOS</div>
-      <h1>O lado B dos<br><em>bons achados.</em></h1>
-      <p>Produtos que chamam atenção. Ofertas que merecem ser encontradas.</p>
-      <a class="hero-cta" href="#produtos">Explore os achados <span aria-hidden="true">↓</span></a>
-      <div class="hero-index" aria-hidden="true">PB — 001 / 2026</div>
-    </section>
-
-    <section class="featured-section" id="produtos">
-      <div class="section-heading">
-        <div>
-          <div class="eyebrow dark"><span class="eyebrow-line"></span> SELEÇÃO DA PRATELEIRA</div>
-          <h2>Achados em destaque<span>.</span></h2>
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-mark" aria-hidden="true"></span>Curadoria independente de ofertas</p>
+          <h1 id="hero-title">O lado B dos <em>bons achados.</em></h1>
+          <p class="hero-lead">Produtos escolhidos a dedo em diferentes lojas, reunidos em uma prateleira só sua. Ofertas claras, sem labirinto.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#produtos">Ver achados <span aria-hidden="true">↓</span></a>
+            <a class="btn btn-ghost" href="#como-funciona">Como funcionam as ofertas</a>
+          </div>
+          <ul class="hero-notes" aria-label="Diferenciais da Prateleira B">
+            <li><strong>Várias lojas</strong><span>em um só catálogo</span></li>
+            <li><strong>Links transparentes</strong><span>com aviso de comissão</span></li>
+            <li><strong>Curadoria humana</strong><span>sem excesso de ruído</span></li>
+          </ul>
         </div>
-        <span class="section-count" id="product-count">01 ITEM</span>
-      </div>
 
-      <div class="filters" id="filters" aria-label="Filtrar produtos"></div>
-      <div class="product-grid" id="product-grid" aria-live="polite"></div>
-      <p class="empty-state" id="empty-state" hidden>Nenhum produto nesta categoria por enquanto.</p>
+        <div class="hero-art" aria-hidden="true">
+          <div class="hero-board">
+            <div class="board-head"><span>Prateleira B.</span><span>Seleção 01</span></div>
+            <div class="board-grid">
+              <div class="board-tile board-tile--brand"><span>B.</span></div>
+              <div class="board-tile board-tile--accent"><span>Novo<br>achado</span></div>
+              <div class="board-tile board-tile--wide">
+                <span class="tile-caption">Na prateleira</span>
+                <ul>
+                  <li>Tecnologia</li>
+                  <li>Casa</li>
+                  <li>Beleza</li>
+                  <li>Outros</li>
+                </ul>
+              </div>
+              <div class="board-tile board-tile--shelf">
+                <span class="shelf-bar"></span>
+                <span class="shelf-bar shelf-bar--short"></span>
+                <span class="shelf-caption">Várias lojas.<br>Um só lugar.</span>
+              </div>
+            </div>
+          </div>
+          <div class="hero-sticker"><span>curadoria</span><strong>sem ruído</strong></div>
+        </div>
+      </div>
     </section>
 
-    <section class="about-strip">
-      <div class="about-symbol">B.</div>
-      <div>
-        <div class="eyebrow light">MENOS ENROLAÇÃO. MAIS DESCOBERTAS.</div>
-        <h2>O próximo bom achado<br>pode estar aqui.</h2>
+    <section class="catalog" id="produtos" aria-labelledby="catalog-title">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow dark"><span class="eyebrow-mark" aria-hidden="true"></span>Seleção da prateleira</p>
+            <h2 id="catalog-title">Achados em destaque<span class="title-dot">.</span></h2>
+          </div>
+          <p class="section-count" id="product-count" aria-live="polite">—</p>
+        </div>
+
+        <div class="catalog-toolbar" id="catalog-toolbar" hidden>
+          <div class="search-field">
+            <svg class="search-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false">
+              <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"></circle>
+              <path d="M16.5 16.5 21 21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+            </svg>
+            <label class="sr-only" for="search-input">Buscar produtos</label>
+            <input id="search-input" type="search" placeholder="Buscar por produto, categoria ou loja" autocomplete="off" spellcheck="false" aria-controls="product-grid">
+          </div>
+          <div class="store-field" id="store-field" hidden>
+            <label class="sr-only" for="store-filter">Filtrar por loja</label>
+            <select id="store-filter" aria-controls="product-grid"></select>
+            <svg class="select-icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false">
+              <path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+          </div>
+        </div>
+
+        <div class="filters" id="filters" role="group" aria-label="Filtrar produtos por categoria" hidden></div>
+        <p class="catalog-message" id="catalog-warning" role="status" hidden></p>
+        <p class="catalog-message catalog-message--error" id="catalog-error" role="alert" hidden></p>
+        <noscript><p class="catalog-message">Ative o JavaScript para visualizar o catálogo de produtos.</p></noscript>
+
+        <div class="product-grid" id="product-grid" aria-live="polite"></div>
+
+        <div class="empty-state" id="empty-state" hidden>
+          <span class="empty-mark" aria-hidden="true">B.</span>
+          <p id="empty-message">Nenhum produto cadastrado no catálogo por enquanto.</p>
+          <button class="btn btn-secondary" id="clear-filters" type="button" hidden>Limpar filtros</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="how" id="como-funciona" aria-labelledby="how-title">
+      <div class="container">
+        <div class="how-panel">
+          <div class="how-intro">
+            <p class="eyebrow light"><span class="eyebrow-mark" aria-hidden="true"></span>Sem labirinto</p>
+            <h2 id="how-title">Uma prateleira, <em>várias lojas.</em></h2>
+            <p>Cada oferta leva direto à loja de origem. A Prateleira B só organiza a descoberta — a compra acontece no site da loja.</p>
+          </div>
+          <ol class="how-steps">
+            <li>
+              <span class="step-num" aria-hidden="true">01</span>
+              <h3>Curadoria</h3>
+              <p>Poucos itens, escolhidos com critério. Sem catálogo infinito e sem pressa artificial.</p>
+            </li>
+            <li>
+              <span class="step-num" aria-hidden="true">02</span>
+              <h3>Você escolhe a loja</h3>
+              <p>Cada card identifica a loja e abre a oferta em uma nova aba, com segurança.</p>
+            </li>
+            <li>
+              <span class="step-num" aria-hidden="true">03</span>
+              <h3>Transparência</h3>
+              <p>Alguns links podem gerar comissão para a Prateleira B, sem custo adicional para você.</p>
+            </li>
+          </ol>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer>
-    <a class="footer-brand" href="#">PRATELEIRA B.</a>
-    <span>O lado B dos bons achados.</span>
-    <span class="disclosure">Alguns links podem gerar comissão para a Prateleira B, sem custo adicional para você.</span>
-    <span class="copyright">© <span id="year"></span> Prateleira B.</span>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand-block">
+        <a class="footer-brand" href="#top">Prateleira B<span>.</span></a>
+        <p>O lado B dos bons achados.</p>
+      </div>
+      <div class="footer-meta">
+        <p class="disclosure"><strong>Divulgação:</strong> alguns links podem gerar comissão para a Prateleira B, sem custo adicional para você. Preços e disponibilidade podem mudar na loja de origem.</p>
+        <p class="copyright">© <span id="year"></span> Prateleira B. Feito com curadoria.</p>
+      </div>
+    </div>
   </footer>
 
-  <script src="products.js"></script>
+  <script src="integrations/registry.js"></script>
+  <script src="integrations/generic.js"></script>
+  <script src="integrations/mercado-livre.js"></script>
+  <script src="catalog.js"></script>
+  <script src="products.js" onerror="window.__productsLoadFailed = true"></script>
   <script src="script.js"></script>
 </body>
 </html>

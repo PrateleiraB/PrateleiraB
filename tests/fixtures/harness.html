@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prateleira B — harness de testes</title>
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner"><a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">B</span><span class="brand-name">Prateleira <b>B.</b></span></a></div>
+  </header>
+  <main id="top">
+    <section class="catalog">
+      <div class="container">
+        <p class="section-count" id="product-count" aria-live="polite">—</p>
+        <div class="catalog-toolbar" id="catalog-toolbar" hidden>
+          <div class="search-field">
+            <label class="sr-only" for="search-input">Buscar produtos</label>
+            <input id="search-input" type="search" aria-controls="product-grid">
+          </div>
+          <div class="store-field" id="store-field" hidden>
+            <label class="sr-only" for="store-filter">Filtrar por loja</label>
+            <select id="store-filter" aria-controls="product-grid"></select>
+          </div>
+        </div>
+        <div class="filters" id="filters" role="group" aria-label="Filtrar produtos por categoria" hidden></div>
+        <p class="catalog-message" id="catalog-warning" role="status" hidden></p>
+        <p class="catalog-message catalog-message--error" id="catalog-error" role="alert" hidden></p>
+        <div class="product-grid" id="product-grid" aria-live="polite"></div>
+        <div class="empty-state" id="empty-state" hidden>
+          <p id="empty-message">Nenhum produto cadastrado no catálogo por enquanto.</p>
+          <button class="btn btn-secondary" id="clear-filters" type="button" hidden>Limpar filtros</button>
+        </div>
+      </div>
+    </section>
+  </main>
+  <span id="year"></span>
+
+  <script src="../../integrations/registry.js"></script>
+  <script>
+    (function () {
+      var params = new URLSearchParams(location.search);
+      var integrations = (params.get("integrations") || "generic,mercado-livre").split(",");
+      integrations.forEach(function (id) {
+        if (!/^[a-z0-9-]+$/.test(id)) return;
+        document.write('<script src="../../integrations/' + id + '.js"><\/script>');
+      });
+    })();
+  </script>
+  <script src="../../catalog.js"></script>
+  <script>
+    const PRODUCTS = JSON.parse(decodeURIComponent(new URLSearchParams(location.search).get("products") || "[]"));
+    const CATEGORIES = JSON.parse(decodeURIComponent(new URLSearchParams(location.search).get("categories") || '["Todos","Tecnologia","Casa","Beleza","Outros"]'));
+  </script>
+  <script src="../../script.js"></script>
+</body>
+</html>
